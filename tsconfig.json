@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    /* ---- Language & Module ---- */
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleDetection": "force",
+    "moduleResolution": "bundler",
+    "lib": ["ESNext", "DOM"],
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "jsx": "react-jsx",
+
+    /* ---- Paths & Base ---- */
+    "baseUrl": ".",
+    "paths": {
+      "@shared/*": ["shared/*"]
+    },
+
+    /* ---- Output & Build ---- */
+    "noEmit": true,
+
+    /* ---- Strictness & Type Safety ---- */
+    "strict": true,
+    "skipLibCheck": true,
+    "noFallthroughCasesInSwitch": true,
+
+    /* ---- Optional stricter hygiene ---- */
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "noPropertyAccessFromIndexSignature": false
+  },
+  "include": ["tools", "shared", "index.ts"]
+}

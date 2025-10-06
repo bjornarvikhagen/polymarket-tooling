@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run fetchMarkets",
+      "type": "shell",
+      "command": "bun run tools/fetchMarkets/index.ts"
+    },
+    {
+      "label": "Run postNewMarkets",
+      "type": "shell",
+      "command": "bun run tools/postNewMarkets/index.ts"
+    }
+  ]
+}

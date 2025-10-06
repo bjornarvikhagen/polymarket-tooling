@@ -1,0 +1,17 @@
+{
+  "folders": [
+    { "path": "." },
+    { "path": "shared" },
+    { "path": "tools/fetchMarkets" },
+    { "path": "tools/postNewMarkets" },
+    { "path": "tools/monitorOdds" }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/node_modules": true,
+      "**/.git": true,
+      "**/bun.lock*": true,
+      "**/data": true
+    }
+  }
+}

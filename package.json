@@ -1,0 +1,19 @@
+{
+  "name": "polymarket-tooling",
+  "type": "module",
+  "module": "index.ts",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.6.3"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1"
+  },
+  "scripts": {
+    "fetch": "bun run tools/fetchMarkets/index.ts",
+    "post": "bun run tools/postNewMarkets/index.ts",
+    "monitor": "bun run tools/monitorOdds/index.ts",
+    "dev": "bun --watch tools/fetchMarkets/index.ts"
+  }
+}
